@@ -25,10 +25,16 @@
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" width="25" align="center" alt="Jetpack Compose"/> **Jetpack Compose** (UI Toolkit)
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="25" align="center" alt="Android"/> **Android** (Plataforma)
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="25" align="center" alt="Android Studio"/> **Android Studio** (Entorno de Desarrollo)
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-plain.svg" width="25" align="center" alt="Gradle"/> **Gradle** (Sistema de Construcción)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" width="25" align="center" alt="Gradle"/> **Gradle** (Sistema de Construcción)
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="25" align="center" alt="Room"/> **Room** (Base de Datos Local)
 - <img src="https://cdn.simpleicons.org/ktor/7F52FF" width="25" align="center" alt="Ktor"/> **Ktor** (Cliente HTTP / Backend)
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="25" align="center" alt="Git"/> **Git** (Control de Versiones)
+
+---
+
+## 🎯 Proyección Futura
+
+Mi siguiente gran objetivo es llevar mis aplicaciones al plano **multiplataforma utilizando Kotlin Multiplatform (KMP)**. Mi enfoque principal estará en el desarrollo para **Desktop**, con el fin de reutilizar la lógica de negocio, persistencia y redes de mis apps Android para ofrecer soluciones de escritorio robustas, nativas y con un alto rendimiento, manteniendo un código base unificado.
 
 ---
 
