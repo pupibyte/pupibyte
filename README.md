@@ -45,11 +45,4 @@ Mi siguiente gran objetivo es llevar mis aplicaciones al plano **multiplataforma
 
 ---
 
-## 📫 Contacto
-
-- **Email:** [pupigmp@gmail.com](mailto:pupigmp@gmail.com)  
-- **GitHub:** [@giannimartinez](https://github.com/giannimartinez) *(Reemplaza esto con tu enlace real de GitHub)*
-
----
-
 > **Enfoque actual:** Desarrollo de aplicaciones Android modernas aplicando las mejores prácticas, arquitectura limpia y las últimas herramientas del ecosistema Android.
