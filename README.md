@@ -7,67 +7,43 @@
 
 ---
 
-## 🛠️ Habilidades principales
+## 🧠 Habilidades Técnicas
 
-<p align="left">
-  <!-- Kotlin -->
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/kotlin/default.svg" width="40" height="40" alt="Kotlin" title="Kotlin"/>
-  <!-- Jetpack Compose -->
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jetpack-compose/default.svg" width="40" height="40" alt="Jetpack Compose" title="Jetpack Compose"/>
-  <!-- Android Studio -->
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/android-studio/default.svg" width="40" height="40" alt="Android Studio" title="Android Studio"/>
-  <!-- Git -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git"/>
-  <!-- Gradle (opcional, pero útil para Android) -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" width="40" height="40" alt="Gradle" title="Gradle"/>
-</p>
+- **Desarrollo Android Nativo:** Creación de aplicaciones móviles robustas y modernas.
+- **UI Declarativa:** Diseño de interfaces fluidas y reactivas con **Jetpack Compose**.
+- **Arquitectura:** Implementación de patrones de diseño como **MVVM** (Model-View-ViewModel).
+- **Concurrencia:** Manejo de hilos y programación asíncrona con **Corrutinas** y **Flows**.
+- **Persistencia de Datos:** Almacenamiento local y gestión de bases de datos con **Room**.
+- **Redes:** Consumo de APIs RESTful y WebSockets utilizando **Ktor**.
+- **Herramientas:** Gestión de dependencias con **Gradle** y control de versiones con **Git**.
 
 ---
 
-## 🚀 Tecnologías y herramientas
+## 🛠️ Tecnologías y Herramientas
 
-<p align="left">
-  <!-- Android -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="40" height="40" alt="Android" title="Android"/>
-  <!-- Kotlin (repetido para énfasis) -->
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/kotlin/default.svg" width="40" height="40" alt="Kotlin" title="Kotlin"/>
-  <!-- Jetpack Compose (repetido para énfasis) -->
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jetpack-compose/default.svg" width="40" height="40" alt="Jetpack Compose" title="Jetpack Compose"/>
-  <!-- Ktor -->
-  <img src="https://cdn.jsdelivr.net/npm/@thesvg/icons/icons/ktor.svg" width="40" height="40" alt="Ktor" title="Ktor"/>
-  <!-- Room (usando ícono de base de datos como referencia) -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="Room (Base de datos)" title="Room (Base de datos)"/>
-</p>
-
----
-
-## 🗄️ Gestión de datos y redes
-
-<p align="left">
-  <!-- Room (representado con icono de base de datos) -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="Room" title="Room"/>
-  <!-- PostgreSQL (por si acaso) -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL"/>
-  <!-- GraphQL (opcional) -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" width="40" height="40" alt="GraphQL" title="GraphQL"/>
-  <!-- Ktor (cliente/servidor) -->
-  <img src="https://cdn.jsdelivr.net/npm/@thesvg/icons/icons/ktor.svg" width="40" height="40" alt="Ktor" title="Ktor"/>
-</p>
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="25" align="center" alt="Kotlin"/> **Kotlin** (Lenguaje principal)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" width="25" align="center" alt="Jetpack Compose"/> **Jetpack Compose** (UI Toolkit)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="25" align="center" alt="Android"/> **Android** (Plataforma)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="25" align="center" alt="Android Studio"/> **Android Studio** (Entorno de Desarrollo)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-plain.svg" width="25" align="center" alt="Gradle"/> **Gradle** (Sistema de Construcción)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="25" align="center" alt="Room"/> **Room** (Base de Datos Local)
+- <img src="https://cdn.simpleicons.org/ktor/7F52FF" width="25" align="center" alt="Ktor"/> **Ktor** (Cliente HTTP / Backend)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="25" align="center" alt="Git"/> **Git** (Control de Versiones)
 
 ---
 
 ## 🌐 Idiomas
 
-- **Español:** 100% (nativo)  
-- **Inglés:** 60% (intermedio, en constante mejora)
+- **Español:** 100% (Nativo)  
+- **Inglés:** 60% (Intermedio, en constante mejora)
 
 ---
 
 ## 📫 Contacto
 
-- **Email:** pupigmp@gmail.com  
-- **GitHub:** [@giannimartinez](https://github.com/giannimartinez) (reemplaza con tu usuario real)
+- **Email:** [pupigmp@gmail.com](mailto:pupigmp@gmail.com)  
+- **GitHub:** [@giannimartinez](https://github.com/giannimartinez) *(Reemplaza esto con tu enlace real de GitHub)*
 
 ---
 
-> **Enfoque actual:** Desarrollo de aplicaciones Android modernas con **Jetpack Compose**, arquitectura MVVM, corrutinas, Room para persistencia local y Ktor para comunicación con APIs.
+> **Enfoque actual:** Desarrollo de aplicaciones Android modernas aplicando las mejores prácticas, arquitectura limpia y las últimas herramientas del ecosistema Android.
