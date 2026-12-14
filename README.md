@@ -1,50 +1,73 @@
-# 👋 Hi, I'm Gianni Martínez
+# 👋 Hola, soy Gianni Martínez
 
-**Fullstack Software Engineer | Web Designer**  
-📍 Based in Cuba  
-📫 You can contact me at **pupigmp@gmail.com**  
-🤝 Open to Collaborating on Freelance Projects | Startup Ideas  
+**Desarrollador Android | Especialista en Jetpack Compose**  
+📍 Basado en Cuba  
+📫 Puedes contactarme en **pupigmp@gmail.com**  
+🤝 Abierto a colaborar en proyectos freelance | Ideas de startups  
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Habilidades principales
+
 <p align="left">
-  <!-- Typescript -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40"/>
-  <!-- C# -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" height="40"/>
+  <!-- Kotlin -->
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/kotlin/default.svg" width="40" height="40" alt="Kotlin" title="Kotlin"/>
+  <!-- Jetpack Compose -->
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jetpack-compose/default.svg" width="40" height="40" alt="Jetpack Compose" title="Jetpack Compose"/>
+  <!-- Android Studio -->
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/android-studio/default.svg" width="40" height="40" alt="Android Studio" title="Android Studio"/>
   <!-- Git -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
-  <!-- Bun -->
-  <img src="https://bun.sh/logo.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git"/>
+  <!-- Gradle (opcional, pero útil para Android) -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" width="40" height="40" alt="Gradle" title="Gradle"/>
 </p>
 
 ---
 
-## 🚀 Technologies
+## 🚀 Tecnologías y herramientas
+
 <p align="left">
-  <!-- Angular -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="40" height="40"/>
-  <!-- NodeJS -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40"/>
-  <!-- NestJS -->
-  <img src="https://nestjs.com/img/logo-small.svg" width="40" height="40"/>  
-  <!-- .NET -->
-  <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Microsoft_.NET_logo.svg" width="40" height="40"/>
+  <!-- Android -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="40" height="40" alt="Android" title="Android"/>
+  <!-- Kotlin (repetido para énfasis) -->
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/kotlin/default.svg" width="40" height="40" alt="Kotlin" title="Kotlin"/>
+  <!-- Jetpack Compose (repetido para énfasis) -->
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jetpack-compose/default.svg" width="40" height="40" alt="Jetpack Compose" title="Jetpack Compose"/>
+  <!-- Ktor -->
+  <img src="https://cdn.jsdelivr.net/npm/@thesvg/icons/icons/ktor.svg" width="40" height="40" alt="Ktor" title="Ktor"/>
+  <!-- Room (usando ícono de base de datos como referencia) -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="Room (Base de datos)" title="Room (Base de datos)"/>
 </p>
 
 ---
 
-## 🗄️ Data Management
+## 🗄️ Gestión de datos y redes
+
 <p align="left">
-  <!-- PostgreSQL -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40"/>
-  <!-- SQLite -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" height="40"/>
-  <!-- SQL Server -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="40" height="40"/>
-  <!-- GraphQL -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" width="40" height="40"/>
+  <!-- Room (representado con icono de base de datos) -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="Room" title="Room"/>
+  <!-- PostgreSQL (por si acaso) -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL"/>
+  <!-- GraphQL (opcional) -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" width="40" height="40" alt="GraphQL" title="GraphQL"/>
+  <!-- Ktor (cliente/servidor) -->
+  <img src="https://cdn.jsdelivr.net/npm/@thesvg/icons/icons/ktor.svg" width="40" height="40" alt="Ktor" title="Ktor"/>
 </p>
 
 ---
+
+## 🌐 Idiomas
+
+- **Español:** 100% (nativo)  
+- **Inglés:** 60% (intermedio, en constante mejora)
+
+---
+
+## 📫 Contacto
+
+- **Email:** pupigmp@gmail.com  
+- **GitHub:** [@giannimartinez](https://github.com/giannimartinez) (reemplaza con tu usuario real)
+
+---
+
+> **Enfoque actual:** Desarrollo de aplicaciones Android modernas con **Jetpack Compose**, arquitectura MVVM, corrutinas, Room para persistencia local y Ktor para comunicación con APIs.
